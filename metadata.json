@@ -1,0 +1,5 @@
+{
+  "name": "第三版图文手动输入api",
+  "description": "一款基于Gemini AI的智能图片修改工具。用户上传一张原图（场景图）和多张相似产品图，AI将自动把原图中的产品替换为目标产品，同时保留原有的光影和透视关系。",
+  "requestFramePermissions": []
+}
